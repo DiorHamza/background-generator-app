@@ -1,0 +1,42 @@
+h1 {
+    font-size: 80px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#whiteBox {
+    width: 30px;
+    height: 30px;
+    border: 2px solid black;
+}
+
+#redBox {
+    width: 30px;
+    height: 30px;
+    border: 2px solid black;
+}
+
+
+body {
+    font: 'Raleway', sans-serif;
+    color: rgba(0, 0, 0, .5);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: .5em;
+    top: 15%;
+    background: linear-gradient(to right, rgb(224, 224, 224), rgb(255, 0, 0));
+}
